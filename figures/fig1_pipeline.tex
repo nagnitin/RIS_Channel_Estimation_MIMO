@@ -1,0 +1,28 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usetikzlibrary{arrows.meta,positioning,fit,calc}
+\begin{document}
+\begin{tikzpicture}[font=\scriptsize,>=Stealth,
+  blk/.style={draw,rounded corners=1.5pt,minimum height=8mm,align=center,inner sep=2pt},
+  tx/.style={blk,fill=green!12,minimum width=15mm},
+  rx/.style={blk,fill=red!10,minimum width=17mm},
+  ris/.style={blk,fill=violet!12,minimum width=20mm},
+  nn/.style={blk,fill=blue!10,minimum width=14mm},
+  ls/.style={blk,fill=yellow!20,minimum width=11mm}]
+\node[tx] (tx) {Tx\\pilots $\mathbf X$};
+\node[rx,right=32mm of tx] (rx) {Rx\\$\mathbf y=\mathbf X^{H}\mathbf h+\mathbf n$};
+\node[ris] (ris) at ($(tx)!0.5!(rx)+(0,11mm)$) {RIS\\$8\times8$ elements};
+\draw[->] (tx.east) -- node[above,pos=.5]{direct path} (rx.west);
+\draw[->] (tx.north) |- (ris.west);
+\draw[->] (ris.east) -| (rx.north);
+\node[ls,below=12mm of rx] (ls) {LS\\$\hat{\mathbf h}_{\rm LS}$};
+\node[nn,left=4mm of ls] (sr) {SRCNN\\$f_{\rm SR}$};
+\node[nn,left=4mm of sr] (dn) {DnCNN\\$f_{\rm Dn}$};
+\node[tx,left=4mm of dn,fill=orange!15] (out) {Output\\$\hat{\mathbf h}$};
+\draw[->] (rx.south) -- (ls.north);
+\draw[->] (ls) -- (sr);
+\draw[->] (sr) -- (dn);
+\draw[->] (dn) -- (out);
+\node[draw,dashed,fit=(sr)(dn),inner sep=2.5pt] (cn) {};
+\node[font=\tiny\itshape,below=0.5mm of cn] {ChannelNet (LS-initialized residual learner)};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,15 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{pgfplots}\pgfplotsset{compat=1.16}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=8.6cm,height=5.0cm,font=\scriptsize,
+  xmode=log,xtick={100,250,500,1000,1400},xticklabels={100,250,500,1000,1400},minor x tick num=0,
+  xmin=80,xmax=1700,ymin=-10,ymax=0.5,
+  xlabel={Target training samples $N_{\rm train}$},ylabel={$\Delta$NMSE = transfer $-$ scratch (dB)},
+  grid=both,grid style={gray!25},legend pos=south east,legend style={draw=gray!60}]
+\draw[gray,dotted] (axis cs:80,0) -- (axis cs:1700,0);
+\addplot[blue,thick,mark=*]  table[col sep=comma,x=ntrain,y=fwd]{../data/table3_gap_fwd_rev.csv};\addlegendentry{VehA$\rightarrow$SUI-5 (forward)}
+\addplot[red,thick,dashed,mark=square*] table[col sep=comma,x=ntrain,y=rev]{../data/table3_gap_fwd_rev.csv};\addlegendentry{SUI-5$\rightarrow$VehA (reverse)}
+\end{axis}
+\end{tikzpicture}
+\end{document}

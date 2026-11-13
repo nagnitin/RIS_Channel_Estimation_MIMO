@@ -1,0 +1,31 @@
+# MATLAB editor and workspace files
+*.asv
+*.m~
+*.mat
+*.fig
+*.mlx.autosave
+
+# Generated experiment outputs
+results/*
+!results/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

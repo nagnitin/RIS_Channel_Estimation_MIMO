@@ -1,0 +1,18 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{pgfplots}\pgfplotsset{compat=1.16}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=8.6cm,height=5.6cm,font=\scriptsize,
+  xmode=log,xtick={100,250,500,1000,1400},xticklabels={100,250,500,1000,1400},
+  minor x tick num=0,xmin=80,xmax=1700,ymin=-27,ymax=-9,
+  xlabel={SUI-5 target training samples $N_{\rm train}$},ylabel={NMSE (dB) [lower is better]},
+  grid=both,grid style={gray!25},legend pos=north east,legend style={draw=gray!60}]
+\addplot[blue,thick,mark=*,error bars/.cd,y dir=both,y explicit] table[col sep=comma,x=ntrain,y=tf_mean,y error=tf_std]{../data/table2_transfer_vs_scratch.csv};
+\addlegendentry{Transfer (VehA-pretrained)}
+\addplot[red,thick,dashed,mark=square*,error bars/.cd,y dir=both,y explicit] table[col sep=comma,x=ntrain,y=sc_mean,y error=sc_std]{../data/table2_transfer_vs_scratch.csv};
+\addlegendentry{Scratch (random init.)}
+\draw[<->,thin] (axis cs:100,-21.33) -- (axis cs:100,-12.47);
+\node[font=\tiny,anchor=west] at (axis cs:108,-17) {8.86 dB};
+\end{axis}
+\end{tikzpicture}
+\end{document}
