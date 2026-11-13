@@ -177,4 +177,4 @@ No software license was supplied with the source package, so this repository int
 
 Nag, N. R., Alam, N. T., Saikia, B., Das, D., Medhi, J. P., and Bhattacharjya, U., “SNR-Generalization Limits and Transfer Learning for LS-Initialized Deep Channel Estimation in RIS-Assisted MIMO Systems,” accepted conference paper, camera-ready version included in `paper/camera_ready.pdf`.
 
-Please add the final conference name, year, DOI or proceedings details here once they are available.
+EM3I, 2027, (DOI WILL BE HERE) or proceedings details here once they are available.
