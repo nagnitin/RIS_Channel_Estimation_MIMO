@@ -10,7 +10,7 @@
 ---
 
 > **Paper:** *SNR-Generalization Limits and Transfer Learning for LS-Initialized Deep Channel Estimation in RIS-Assisted MIMO Systems*
-> Nag, N. R., Alam, N. T., Saikia, B., Das, D., Medhi, J. P., and Bhattacharjya, U.
+> Nag N.R., Alam N.T., Saikia B., Das D., Medhi J.P., and Upasana B.
 > *EM3I 2027* — DOI / proceedings details to be updated upon publication.
 
 ---
@@ -149,8 +149,8 @@ If you use this code or data in your work, please cite:
 @inproceedings{nag2027ris,
   title     = {SNR-Generalization Limits and Transfer Learning for LS-Initialized
                Deep Channel Estimation in RIS-Assisted MIMO Systems},
-  author    = {Nag, Nitin Ranjan and Alam, N. T. and Saikia, B. and
-               Das, D. and Medhi, J. P. and Bhattacharjya, U.},
+  author    = {Nag, N. R. and Alam, N. T. and Saikia, B. and
+               Das, D. and Medhi, J. P. and Upasana, B.},
   booktitle = {Proceedings of EM3I 2027},
   year      = {2027},
   note      = {DOI to be updated upon publication}
