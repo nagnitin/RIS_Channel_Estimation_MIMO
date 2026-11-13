@@ -4,10 +4,9 @@ MATLAB and IEEE LaTeX project for the accepted conference paper:
 
 > **SNR-Generalization Limits and Transfer Learning for LS-Initialized Deep Channel Estimation in RIS-Assisted MIMO Systems**
 
-The repository contains the manuscript source, the camera-ready PDF, MATLAB experiment scripts, helper functions, the CSV result files used by the manuscript figures, and the figure assets.
+The repository contains the MATLAB experiment scripts, helper functions, the CSV result files used by the manuscript figures, and the figure assets.
 
-> [!IMPORTANT]
-> **Reproducibility status:** The MATLAB experiment pipeline in this repository has not yet been executed and validated end-to-end. The CSV files and the camera-ready figures currently correspond to the values distributed with the manuscript; they are not evidence that the included MATLAB scripts have regenerated those values. A static code review also identified several potential MATLAB execution and implementation issues. Read [`docs/CODE_REVIEW_AND_REPRODUCIBILITY.md`](docs/CODE_REVIEW_AND_REPRODUCIBILITY.md) before describing the code as fully reproducible or relying on it for new experiments.
+
 
 ## Repository contents
 
